@@ -13,7 +13,7 @@
 
 # Welcome to your new notebook
 # Type here in the cell editor to add code!
-print("Esta es la primera versión 1.0")
+print("Esta es la segunda versión 2.0")
 
 # METADATA ********************
 
