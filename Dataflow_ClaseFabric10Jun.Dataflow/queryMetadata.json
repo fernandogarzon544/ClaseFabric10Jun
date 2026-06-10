@@ -1,0 +1,22 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "Dataflow_ClaseFabric10Jun",
+  "queryGroups": [],
+  "documentLocale": "es-ES",
+  "queriesMetadata": {
+    "DimChannel": {
+      "queryId": "49928871-e8ff-4ae1-915c-537373d3f56a",
+      "queryName": "DimChannel"
+    }
+  },
+  "connections": [
+    {
+      "path": "Lakehouse",
+      "kind": "Lakehouse",
+      "connectionId": "{\"ClusterId\":\"a8d441eb-e6eb-4a2b-ba44-af3012673b6a\",\"DatasourceId\":\"c242aa35-0236-4b81-b6eb-3800b2424420\"}"
+    }
+  ]
+}
